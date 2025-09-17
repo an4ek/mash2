@@ -4,7 +4,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
 
-
 def num_1():
     data = np.random.normal(loc=1.5, scale=0.5, size=100)
 
